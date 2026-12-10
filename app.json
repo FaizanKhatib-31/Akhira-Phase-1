@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Namaz Times",
+    "slug": "namaz-times-rn",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0D0E12",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.akhira.namaztimes"
+    },
+    "android": {
+      "package": "com.akhira.namaztimes",
+      "adaptiveIcon": {
+        "backgroundColor": "#0D0E12",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-font",
+      "./plugins/withNamazPermissions"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+capability	source_dep	target_dep	tier	new_arch_status
+UI_Theme_Fonts	Compose Material3 + TTF	expo-font + @expo-google-fonts/plus-jakarta-sans + @expo-google-fonts/space-grotesk	0/1	js
+Navigation	Custom AppTab state + FloatingBottomNavBar	@react-navigation/native + @react-navigation/bottom-tabs + react-native-screens	2	codegen
+Graphics_SunArc_Compass_Tasbih	Compose Canvas	react-native-svg + react-native-reanimated	2	codegen
+Lists	Compose LazyColumn	@shopify/flash-list + FlatList/ScrollView	2	codegen
+Networking	Retrofit + Moshi + HttpURLConnection	fetch API + pure TS parser	0	js
+LocalDB	Room (SQLite)	expo-sqlite	1	expo-module
+Preferences	SharedPreferences	@react-native-async-storage/async-storage	2	codegen
+GPS_Location	play-services-location FusedLocation	expo-location	1	expo-module
+Haptics	LocalHapticFeedback	expo-haptics	1	expo-module
+Qibla_Compass_Sensor	QiblaSensorController (SensorManager + GeomagneticField)	modules/qibla-sensor (Kotlin SensorManager + Swift CoreLocation CLHeading)	4	expo-module
+Exact_Prayer_Alarms	AlarmManager + AlarmReceiver + BootReceiver	modules/prayer-alarm (Kotlin AlarmManager/Receivers + Swift UNUserNotificationCenter)	4	expo-module
+State_Management	ViewModel + StateFlow	zustand	0	js

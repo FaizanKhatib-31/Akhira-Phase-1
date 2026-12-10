@@ -1,0 +1,5 @@
+screen_id	kotlin_source	rn_target	nav_route	overlays_modals	status
+SalatDashboard	ui/MainPrayerScreen.kt	src/screens/MainPrayerScreen.tsx	Salat	SahihHadithExpandedOverlay, MasjidPresetManagerOverlay, CalculationMethodOverlay	implemented
+TasbihCounter	ui/TasbihScreen.kt	src/screens/TasbihScreen.tsx	Tasbih	none	implemented
+QiblaCompass	ui/QiblaScreen.kt	src/screens/QiblaScreen.tsx	Qibla	none	implemented
+FloatingNavDock	ui/components/FloatingBottomNavBar.tsx	src/components/FloatingBottomNavBar.tsx	TabBar	none	implemented

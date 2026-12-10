@@ -1,0 +1,7 @@
+domain	kotlin_source	storage_mechanism	rn_target	notes
+PrayerTimesCache	data/AppDatabase.kt, data/PrayerTimeDao.kt, data/PrayerModels.kt	Room table prayer_times (v3)	src/data/prayerDatabase.ts (expo-sqlite)	Keyed by dateStr (DD-MM-YYYY) with city, country, methodId
+AppSettings	ui/PrayerViewModel.kt (namaz_settings)	SharedPreferences (city, country, method_id, lead_minutes, notify_enabled, tasbih_count)	src/data/settingsRepository.ts + PrayerAlarm native SharedPreferences sync	Synced to Android SharedPreferences via PrayerAlarm module for BootReceiver/AlarmReceiver
+MasjidPresets	data/MasjidPresetRepository.kt	SharedPreferences JSON (masjid_presets_json, selected_masjid_preset_id)	src/data/masjidPresetRepository.ts (AsyncStorage)	CRUD + active preset selection
+SahihHadithState	data/SahihHadithRepository.kt (SahihHadithManager)	SharedPreferences (hadith_last_date, hadith_last_id, hadith_seen_ids)	src/data/hadithStorage.ts (AsyncStorage)	Zero-repeat daily & manual cycling across 32 narrations
+LiveCountdownAndSunArc	ui/PrayerViewModel.kt (1s ticker)	StateFlow currentPrayer + sunArcState	src/store/usePrayerStore.ts (atomic Zustand slice)	Isolated selector prevents re-rendering prayer squares every second
+QiblaLocationState	ui/PrayerViewModel.kt (qiblaLocation)	StateFlow (GPS vs CityCoordinateFallback)	src/store/usePrayerStore.ts	GPS overrides city fallback when received
