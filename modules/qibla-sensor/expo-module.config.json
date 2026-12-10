@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["QiblaSensorModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.qiblasensor.QiblaSensorModule"]
+  }
+}
